@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "efficient-enchanting",
+  "version": "${version}",
+  "name": "Efficient Enchanting",
+  "description": "Calculates the cheapest legal anvil order for a target item and enchanted books.",
+  "authors": [
+    "awaki"
+  ],
+  "license": "CC0-1.0",
+  "icon": "assets/efficient-enchanting/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "efficient.enchanting.client.EfficientEnchantingClient"
+    ]
+  },
+  "mixins": [
+    "efficient-enchanting.client.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "${minecraftRange}",
+    "java": ">=25",
+    "fabric-api": "${fabricApiRange}"
+  }
+}

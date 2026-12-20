@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "package": "efficient.enchanting.client.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "AbstractContainerScreenMixin",
+    "AnvilMenuMixin",
+    "ContainerRenderHookMixin",
+    "GuiItemRenderStateMixin",
+    "GuiRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
