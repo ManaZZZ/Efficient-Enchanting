@@ -25,7 +25,7 @@ gradlew.bat testAllClients
 gradlew.bat :mc264:runClient
 ```
 
-**After every change**, run `gradlew.bat build testAllClients`. `build` compiles all versions, runs the unit tests, makes one numbered JAR and checks its contents. `testAllClients` starts that same JAR on 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4 and 26.4.1, one after the other. Use both in one command, or the second packages another number. The game windows need the desktop: leave mouse and keyboard alone meanwhile.
+**After every change**, run `gradlew.bat build testAllClients`. `build` compiles all versions, runs the unit tests, makes one numbered JAR and checks its contents. `testAllClients` starts that same JAR on 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4 and 26.4.1, one after the other. Use both in one command, or the second packages another number. The game windows need the desktop: leave mouse and keyboard alone meanwhile. GitHub runs only `build` after every push: the game windows stall on its servers.
 
 **For a release**, raise `mod_version` in `gradle.properties` above every version in `releases/`, add it to `CHANGELOG.md` and run `gradlew.bat build testAllClients -PreleaseBuild`. Publish the file from `releases/` under its own name. Existing JARs are never overwritten, and `clean` leaves `releases/` alone.
 

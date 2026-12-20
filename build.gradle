@@ -151,7 +151,7 @@ tasks.register('verifyBundle') {
             def metadata = new JsonSlurper().parse(outer.getInputStream(outer.getEntry('fabric.mod.json')))
             assert metadata.jars.size() == implementationProjects.size()
             assert !metadata.entrypoints && !metadata.mixins
-            assert metadata.license == 'CC0-1.0' && outer.getInputStream(outer.getEntry('LICENSE')).text.contains('CC0 1.0 Universal')
+            assert metadata.license == 'MIT' && outer.getInputStream(outer.getEntry('LICENSE')).text.startsWith('MIT License')
             assert metadata.version == rootProject.version.toString() && outer.getEntry(metadata.icon) != null
             metadata.jars.each { item ->
                 assert outer.getEntry(item.file) != null

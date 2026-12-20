@@ -53,4 +53,4 @@ all seven versions. Releases are built with `-PreleaseBuild` and kept in
 
 ## License
 
-This template is available under the MIT license. Feel free to learn from it and incorporate it in your own projects.
+[MIT](LICENSE). You may use, change and share this mod, including in modpacks, as long as the license text stays with it.
