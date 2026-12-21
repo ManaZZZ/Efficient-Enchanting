@@ -1,5 +1,11 @@
 # Universal JAR validation
 
+## 2.0.1
+
+Release: `releases/efficient-enchanting-2.0.1-fabric-mc26-universal.jar` (190,050 bytes), SHA-256 `d9339ccc40dc846a44ee15e8fdf12821596b578104de2d9065a12074120ef91d`, built on 2026-12-21 with Java 25.
+
+The only change since 2.0.0 is the license: MIT instead of CC0, in the metadata and in the bundled `LICENSE`. The bundle check, the 5 unit tests and all client tests described under 2.0.0 passed on this exact file on 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4 and 26.4.1, confirmed by its hash in every game log.
+
 ## 2.0.0
 
 Release: `releases/efficient-enchanting-2.0.0-fabric-mc26-universal.jar` (192,224 bytes), SHA-256 `a6f2f2c29b69d5ec3d67cef094021bcef6d46674212a820f85f74afd03938343`, built on 2026-12-20 with Java 25.

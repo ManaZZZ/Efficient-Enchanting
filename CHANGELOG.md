@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.0.1
+
+- Now under the MIT license
+
 ## 2.0.0
 
 - One file for Minecraft 26.1 to 26.4.1
